@@ -16,3 +16,7 @@ Deploy: push to GitHub, then import the repo on Vercel (or Netlify). Defaults wo
 - Projects (text, links, screenshots): `src/data/projects.js`
 - Skills: `src/data/skills.js`
 - Colors and fonts: the `@theme` block in `src/index.css`
+<<<<<<< HEAD
+=======
+
+>>>>>>> 1b6e90e (Resume updated)

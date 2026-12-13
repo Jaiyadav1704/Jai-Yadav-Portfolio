@@ -6,9 +6,9 @@ export const site = {
   email: "jaiy7829@gmail.com",
   github: "https://github.com/Jaiyadav1704",
   linkedin: "https://www.linkedin.com/in/jaiyadav01/",
-  // Put your PDF in the /public folder and keep this path in sync with its name.
-  resumePath: "/resume-fullstack.pdf",
-  resumeFileName: "resume-fullstack.pdf",
+  phone: "+91 8979978492",
+  resumePath: "/Jai_FullStack-developer.pdf",
+  resumeFileName: "Jai_FullStack-developer.pdf",
 };
 
 export const navLinks = [
