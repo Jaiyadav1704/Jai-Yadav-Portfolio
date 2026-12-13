@@ -16,8 +16,3 @@ Deploy: push to GitHub, then import the repo on Vercel (or Netlify). Defaults wo
 - Projects (text, links, screenshots): `src/data/projects.js`
 - Skills: `src/data/skills.js`
 - Colors and fonts: the `@theme` block in `src/index.css`
-
-## To-do before publishing
-1. Add your resume as `public/resume.pdf` (the Download Resume buttons link to it).
-2. Replace the chat app GitHub URL in `src/data/projects.js` (search for REPLACE-WITH-CHAT-APP-REPO).
-3. Add screenshots to `public/screenshots/` and set each `src` in `src/data/projects.js`.
