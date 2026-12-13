@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf6ee;
+  --color-cream-deep: #f2ebdd;
+  --color-sand: #e4d9c3;
+  --color-moss: #e3eadf;
+  --color-sage: #7c9a82;
+  --color-sage-dark: #4a6652;
+  --color-ink: #2d3a31;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+}
+
+html { background: var(--color-cream); }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+section[id] { scroll-margin-top: 5rem; }
+:focus-visible { outline: 2px solid var(--color-sage-dark); outline-offset: 3px; }
+
+/* Shared button styles used by Hero, Projects and Contact */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.65rem 1.3rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+}
+.btn-primary { background: var(--color-sage-dark); color: var(--color-cream); }
+.btn-primary:hover { background: var(--color-ink); }
+.btn-secondary { border: 1px solid var(--color-sage); color: var(--color-sage-dark); }
+.btn-secondary:hover { background: var(--color-moss); }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
