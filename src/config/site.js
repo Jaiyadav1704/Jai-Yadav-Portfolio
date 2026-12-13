@@ -7,8 +7,8 @@ export const site = {
   github: "https://github.com/Jaiyadav1704",
   linkedin: "https://www.linkedin.com/in/jaiyadav01/",
   phone: "+91 8979978492",
-  resumePath: "/Jai_FullStack-developer.pdf",
-  resumeFileName: "Jai_FullStack-developer.pdf",
+  resumePath: "/Jai_FullStack_Developer.pdf",
+  resumeFileName: "Jai_FullStack_Developer.pdf",
 };
 
 export const navLinks = [
