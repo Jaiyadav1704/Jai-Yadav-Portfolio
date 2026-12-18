@@ -16,9 +16,9 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="mx-auto grid max-w-5xl items-center gap-14 px-5 py-20 md:grid-cols-[1.1fr_1fr] md:gap-16 md:py-28"
+      className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-14 px-5 py-20 md:grid-cols-[1.1fr_1fr] md:gap-16 md:py-28"
     >
-      <div>
+      <div className="min-w-0">
         <p className="text-sage-dark">Hi, I'm {site.name}.</p>
 
         <h1 className="mt-5 font-display text-5xl font-semibold leading-[1.1] tracking-tight sm:text-5xl">
@@ -44,7 +44,7 @@ export default function Hero() {
         </p>
       </div>
 
-      <div className="relative">
+      <div className="relative min-w-0">
         <div aria-hidden="true" className="absolute -right-4 -top-4 h-full w-full rounded-[2rem] bg-moss" />
         <figure className="relative overflow-hidden rounded-3xl bg-ink text-cream">
           <figcaption className="border-b border-white/10 px-6 py-3 text-xs text-cream/70">
